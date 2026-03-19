@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sea-blue: #006994;
+  --color-sea-light: #e0f2f1;
+  --color-light-green: #81c784;
+  --color-wood-light: #f5deb3;
+  --color-copper: #b87333;
+  --color-neon-accent: #39ff14;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-sea-light text-slate-900;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');

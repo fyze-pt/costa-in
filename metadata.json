@@ -1,0 +1,7 @@
+{
+  "name": "Costa In - Bar & Restaurante",
+  "description": "Website oficial do Costa In, bar-restaurante à beira-mar na Costa de Caparica, destacando acessibilidade, eventos e gastronomia.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
